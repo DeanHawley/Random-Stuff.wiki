@@ -1,4 +1,4 @@
-I have added and removed more buttons to the settings
+I have added and removed more buttons to the settings in the “Cookie Clicker Steam” mod
 
 1. Export save file ~ Removed
 2. Import save file ~ Removed
