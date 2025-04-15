@@ -1,0 +1,1 @@
+Made the heralds change depending on how many players are playing on the steam version
